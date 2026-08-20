@@ -1,0 +1,12 @@
+[
+  {
+    "question": "Solve for x: 2x + 5 = 15.",
+    "options": ["x = 3", "x = 5", "x = 10", "x = 7"],
+    "answer": 1
+  },
+  {
+    "question": "Evaluate log10(1000).",
+    "options": ["1", "2", "3", "4"],
+    "answer": 2
+  }
+]

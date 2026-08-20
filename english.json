@@ -1,0 +1,12 @@
+[
+  {
+    "question": "Choose the option nearest in meaning to the bold word: The manager was **taciturn** during the briefing.",
+    "options": ["Talkative", "Reserved", "Angry", "Friendly"],
+    "answer": 1
+  },
+  {
+    "question": "Choose the option opposite in meaning: His actions were **altruistic**.",
+    "options": ["Selfish", "Generous", "Careless", "Honest"],
+    "answer": 0
+  }
+]

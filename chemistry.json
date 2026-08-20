@@ -1,0 +1,12 @@
+[
+  {
+    "question": "What is the oxidation number of Manganese in KMnO4?",
+    "options": ["+2", "+4", "+6", "+7"],
+    "answer": 3
+  },
+  {
+    "question": "Which gas is liberated when dilute hydrochloric acid reacts with calcium carbonate?",
+    "options": ["Hydrogen", "Carbon dioxide", "Oxygen", "Chlorine"],
+    "answer": 1
+  }
+]

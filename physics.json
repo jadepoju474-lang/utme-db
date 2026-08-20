@@ -1,0 +1,12 @@
+[
+  {
+    "question": "Which of the following is a scalar quantity?",
+    "options": ["Velocity", "Acceleration", "Mass", "Force"],
+    "answer": 2
+  },
+  {
+    "question": "Calculate the work done when a force of 10 N moves an object through 5 m in its direction.",
+    "options": ["2 J", "15 J", "50 J", "0.5 J"],
+    "answer": 2
+  }
+]
